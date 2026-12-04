@@ -1,0 +1,228 @@
+body {
+    font-family: 'Poppins', Verdana, sans-serif;
+    background-color: #d1d3c6;
+    color: #4e5e47;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #4e5e47;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 45px;
+    letter-spacing: 5px;
+    margin: 5px;
+}
+
+header p {
+    color: #d1d3c6;
+}
+
+nav {
+    background-color: #d1d3c6;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    background-color: #4e5e47;
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #b6c1a6;
+    color: #4e5e47;
+}
+
+/* --- HOME PAGE ONLY --- */
+.oval-box {
+    background-color: #ffffff;
+    color: #4e5e47;
+    width: 80%;
+    max-width: 600px;
+    height: 180px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.tick-list {
+    list-style: none;
+    padding: 0;
+}
+
+.tick-list li {
+    margin: 8px 0;
+    font-size: 17px;
+}
+
+.tick {
+    color: #4e5e47;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+/* --- COMMON BOX --- */
+.box {
+    background-color: #ffffff;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    line-height: 1.5;
+}
+
+.green-box {
+    background-color: #b6c1a6;
+    color: #4e5e47;
+    text-align: center;
+}
+
+h2, h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #4e5e47;
+}
+
+/* --- ABOUT PAGE ONLY --- */
+.about-title {
+    text-align: center;
+    font-size: 32px;
+}
+
+.about-heading {
+    font-size: 22px;
+}
+
+/* --- PRODUCTS PAGE ONLY --- */
+.products-title {
+    font-size: 22px;
+}
+
+.price-title {
+    font-size: 18.5px;
+}
+
+/* --- CONTACT PAGE ONLY --- */
+.contact-title {
+    font-size: 22px;
+}
+
+.color-box {
+    background-color: #d1d3c6;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.button {
+    background-color: #4e5e47;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #b6c1a6;
+    color: #4e5e47;
+}
+
+table, th, td {
+    border: 1px solid #4e5e47;
+    border-collapse: collapse;
+    padding: 8px;
+}
+
+th {
+    background-color: #b6c1a6;
+}
+
+img {
+    max-width: 100%;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+input, textarea {
+    width: 90%;
+    padding: 8px;
+    border: 1px solid #4e5e47;
+}
+
+footer {
+    background-color: #2f3d2b;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    color: white;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 32px;
+    letter-spacing: 12px;
+    margin: 0 0 20px 0;
+    padding-left: 12px;
+}
+
+.footer-links {
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 12px;
+    display: inline-block;
+}
+
+.footer-links a:hover {
+    color: #b6c1a6;
+}
+
+footer p {
+    color: white;
+    font-size: 15px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+    nav a {
+        display: block;
+        margin: 5px;
+    }
+    .box {
+        margin: 10px;
+    }
+    .oval-box {
+        width: 90%;
+        height: 150px;
+    }
+    .footer-links a {
+        display: block;
+        margin: 8px 0;
+    }
+}
